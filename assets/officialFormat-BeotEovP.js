@@ -1,0 +1,1 @@
+function e(e,t){let n=new Set(e.cards.map(e=>e.id)),r=new Set((e.heroes??[]).map(e=>e.id));return t.cardIds.every(e=>n.has(e))&&e.cards.filter(e=>t.cardIds.includes(e.id)).every(e=>!e.heroClass||r.has(e.heroClass))}export{e as t};
